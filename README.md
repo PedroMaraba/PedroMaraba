@@ -17,7 +17,6 @@ Vindo de uma trajetória sólida no setor jurídico, estou em transição de car
 ---
 
 ### ⚡ Fun Fact: 
-Eu sempre quis engordar, mas quando finalmente consegui, percebi que a barriga veio no pacote. Agora estou em uma "Missão de Desfazimento de Negócio" (o famoso distrato corporal). ⚖️🏃‍♂️
 
 ### 📫 Vamos nos conectar?
 * **WhatsApp:** [(21) 97130-4714](https://wa.me/5521971304714)
