@@ -2,7 +2,7 @@
 
 ### 📊 Analista de Dados em Transição | Python | Pandas | Power BI
 
-Vindo de uma trajetória sólida no setor jurídico, estou em transição de carreira para a **Ciência de Dados**. Meu foco é transformar dados complexos em inteligência estratégica para otimização de negócios e redução de custos.
+Estou em transição de carreira para a **Ciência de Dados**. Meu foco é transformar dados complexos em inteligência estratégica para otimização de negócios e redução de custos.
 
 ---
 
