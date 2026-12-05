@@ -16,7 +16,6 @@ Estou em transição de carreira para a **Ciência de Dados**. Meu foco é trans
 
 ---
 
-### ⚡ Fun Fact: 
 
 ### 📫 Vamos nos conectar?
 * **WhatsApp:** [(21) 97130-4714](https://wa.me/5521971304714)
